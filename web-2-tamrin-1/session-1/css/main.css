@@ -1,0 +1,58 @@
+.products {
+  width: 60%;
+  height: 80vh;
+  border: 3px solid black;
+  border-radius: 5px;
+  position: relative;
+  overflow: hidden;
+  top: 50%;
+  bottom: 50%;
+  right: calc(50% - 60% / 2);
+  left: calc(50% - 60% / 2);
+}
+.product-1 {
+  border: 2px solid orchid;
+  width: 80%;
+  height: 65vh;
+  position: absolute;
+  top: 10%;
+  right: calc(50% - 80% / 2);
+  left: calc(50% - 80% / 2);
+}
+.product-2 {
+  border: 2px solid darkblue;
+  width: 80%;
+  height: 50vh;
+  position: absolute;
+  top: 10%;
+  right: calc(50% - 80% / 2);
+  left: calc(50% - 80% / 2);
+}
+.product-3 {
+  border: 2px solid maroon;
+  width: 30%;
+  height: 15vh;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+.product-4 {
+  border: 2px solid darkcyan;
+  width: 80%;
+  height: 8vh;
+  position: absolute;
+  top: 3vh;
+  right: 19vh;
+}
+.product-5 {
+  border: 2px solid purple;
+  width: 25%;
+  height: 14.5vh;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+}
+.products:hover {
+  transition: 1s;
+  display: none;
+}
